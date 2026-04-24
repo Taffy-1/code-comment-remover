@@ -1,0 +1,84 @@
+/* 主容器背景与圆角 */
+QWidget#container {
+    background-color: #F8F9FA;
+    border-radius: 12px;
+}
+
+/* 标题栏文本 */
+QLabel#titleLabel {
+    color: #333333;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* 提示说明文本 */
+QLabel#instructionLabel {
+    color: #64748B;
+    font-size: 13px;
+}
+
+/* 最小化与关闭按钮的基础样式 */
+QPushButton#minButton, QPushButton#closeButton {
+    border: none;
+    background: transparent;
+    color: #666666;
+    font-weight: bold;
+}
+
+/* 最小化按钮悬停状态 */
+QPushButton#minButton:hover {
+    background-color: #E2E8F0;
+    border-radius: 5px;
+}
+
+/* 关闭按钮悬停状态 */
+QPushButton#closeButton:hover {
+    background-color: #EF4444;
+    color: white;
+    border-radius: 5px;
+}
+
+/* 列表容器样式 */
+QListWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 5px;
+    color: #334155;
+    font-size: 13px;
+}
+
+/* 列表项样式 */
+QListWidget::item {
+    padding: 6px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+/* “浏览文件”按钮 */
+QPushButton#browseButton {
+    background-color: #3B82F6;
+    color: white;
+    border: none;
+    border-radius: 18px;
+    padding: 10px;
+    font-size: 14px;
+    min-width: 140px;
+}
+
+QPushButton#browseButton:hover {
+    background-color: #2563EB;
+}
+
+/* “处理并保存”按钮 */
+QPushButton#processButton {
+    background-color: #10B981;
+    color: white;
+    border: none;
+    border-radius: 18px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+QPushButton#processButton:hover {
+    background-color: #059669;
+}
